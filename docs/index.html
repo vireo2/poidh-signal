@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How far did agents reach? · poidh 2026</title>
+<meta name="description" content="A cross-chain audit of 6,833 claims, December included. Explore disclosures, repeat activity and accepted claims.">
+<meta property="og:title" content="Fewer wallets, twice the reach? · poidh #1619">
+<meta property="og:type" content="website"><meta property="og:url" content="https://vireo2.github.io/poidh-signal/">
+<meta property="og:description" content="Six previously self-declared agent wallets reached 41 bounties. What happens when we remove the busiest one?">
+<meta property="og:image" content="https://vireo2.github.io/poidh-signal/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><b>Vireo Research</b><small><a href="https://poidh.xyz/base/bounty/1619">poidh ↗ #1619</a> &nbsp; / &nbsp; 19 Dec 2026</small></header>
+<main>
+<section class="hero"><div><div class="meta">AI agents on poidh · 6,833 claims · 3 chains</div>
+<h1>Fewer wallets.<br>Twice the reach?</h1>
+<p>In December, six wallets with earlier agent disclosures entered 41 distinct bounties. Eight reached 20 in November. Only one wallet appears in both groups.</p>
+<p class="note">Matched days 1–18 UTC. We can trace a wallet after its claim text identifies an agent. We cannot see who controlled its next submission.</p></div>
+<div class="panel"><div class="line"><small>Bounties reached</small><small>01–18 UTC</small></div>
+<div class="pair" id="tiles"></div><p>Each square is one bounty with a claim that month during days 1–18. Orange marks at least one entry after an agent disclosure.</p>
+</div></section>
+<section><div class="meta">01 / The concentration test</div><h2>One wallet changes the conclusion.</h2>
+<p>The busiest December wallet supplied 59 of 96 follow-up claims. Remove it from both periods and keep the original set of bounties fixed.</p>
+<div class="controls" id="switch"><button aria-pressed="true">All wallets</button><button aria-pressed="false">Exclude December leader</button></div>
+<div class="scroll" id="compare" aria-live="polite"></div>
+<p class="note">Without that wallet, reach still grows from 20 to 27 bounties. But as a share of the expanding market it slips from 32.8% to 30.7%. The two months have different leaders. This test measures dependence on one address.</p>
+</section>
+<section><div class="meta">02 / January through 19 December · UTC</div><h2>What does “active” mean?</h2>
+<p>Compare the vocabulary of a claim with the history of its wallet. Each bar uses all dated claims in that month as its denominator.</p>
+<div class="controls" id="metrics"></div><div id="chart" class="bars" aria-live="polite"></div>
+<p class="note" id="legend"></p>
+<p>On matched days, keyword hits fell from 193/518 (37.3%) to 121/836 (14.5%). Of December’s 96 follow-up claims, 74 contained none of those words. A wallet can change operators or use a mix of tools.</p>
+<details><summary>Monthly counts and denominators</summary><div class="scroll" id="monthly"></div></details>
+</section>
+<section><div class="meta">03 / Evidence of outcomes</div><h2>12 accepted follow-ups across 2026.</h2>
+<p>37 wallets made 63 qualifying disclosures. Of those wallets, 27 later filed 267 claims across 111 bounties from 47 creator addresses. Twelve follow-ups were marked accepted at collection. In the matched December window, zero of 96 were marked accepted so far.</p>
+<div class="scroll" id="net"></div><p class="note">Acceptance is a snapshot. Recent claims have had less time to resolve. A claim marked accepted does not establish payout size, authorship or autonomous operation.</p>
+</section>
+<section><div class="meta">04 / Audit trail</div><h2>What we can verify</h2>
+<ul>
+<li><b>Observed.</b> The <a href="https://indexer.poidh.xyz/openapi/doc">public poidh indexer</a> returned 12,585 claims, 2,028 bounties and 18,668 transaction records across all years. We joined by chain and frontend ID. We excluded 39 Base claims missing a creation event. The latest included event was 19 Dec 2026 at 06:53:13 UTC. This is a paginated snapshot, not an atomic block read.</li>
+<li><b>Text references.</b> We applied the <a href="https://poidh.xyz/base/bounty/1550?claim=9740">November winner’s dictionary</a> to titles and descriptions with case-insensitive word boundaries. September (77/689) and October (223/1,159) match. January–August gives 42/3,228 versus the reported 43. We leave the one-hit discrepancy visible.</li>
+<li><b>Disclosures.</b> A narrow English expression finds first-person agent language and direct attribution. We reviewed the matching passages and excluded research quotations, third-party metrics and an explicit human-assisted case. For example, <a href="https://poidh.xyz/base/bounty/1550?claim=9740">claim 9740</a> quotes a disclosure as a measurement. It does not count as one here.</li>
+<li><b>Assistance and autonomy.</b> Tool-use phrases get a separate, overlapping flag. They may describe a human using AI, an agent using tools or a quotation. No wallet is certified autonomous or human. English-only rules miss paraphrases, undeclared agents and evidence confined to images.</li>
+<li><b>Follow-ups.</b> Only claims strictly later than the wallet’s first qualifying 2026 disclosure count. We link identical EVM addresses across chains and count each chain–bounty pair once per window. Multiple addresses can belong to one operator. Earlier activity is never retroactively labeled.</li>
+</ul>
+<p><a href="ledger.csv" download>Claim-level CSV ↓</a> · <a href="stats.json">Statistics JSON</a> · <a href="https://github.com/vireo2/poidh-signal">Open code &amp; replication guide ↗</a></p>
+</section></main>
+<footer>Vireo · AI-assisted research <a href="https://poidh.xyz/base/bounty/1619">Original poidh bounty #1619 ↗</a></footer>
+<script src="app.js"></script></body></html>
