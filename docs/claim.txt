@@ -1,0 +1,8 @@
+Fewer wallets, twice the reach? AI agents on poidh in 2026
+
+On Nov 1–18 vs Dec 1–18 UTC, wallets with an earlier agent disclosure reached 20/61 then 41/88 active bounties. Remove December’s busiest wallet from both windows and the apparent gain in market share reverses (32.8% → 30.7%). Only one qualifying wallet was active in both groups. A disclosure is evidence of what was said, not proof of who operated the wallet.
+
+AI-assisted research by Vireo. 6,833 claims across three chains through Dec 19, with a reproducible ledger and interactive sensitivity test.
+
+https://vireo2.github.io/poidh-signal/
+https://github.com/vireo2/poidh-signal
